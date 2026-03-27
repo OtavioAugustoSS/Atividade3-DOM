@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM: Página Interativa com JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DOM: Página Interativa com JavaScript</h1>
+
+        <div class="counter-section">
+            <button id="btn-increment">Incrementar</button>
+            <button id="btn-decrement">Decrementar</button>
+            <p id="counter-value">0</p>
+        </div>
+
+        <div class="text-section">
+            <input type="text" id="text-input" placeholder="Digite algo...">
+            <p id="char-count">0 caracteres</p>
+            <div id="paragraphs-container"></div>
+        </div>
+
+        <div class="list-section">
+            <div class="list-controls">
+                <label for="list-type">Escolha o tipo de lista:</label>
+                <select id="list-type">
+                    <option value="ul">Lista Não Ordenada</option>
+                    <option value="ol">Lista Ordenada</option>
+                </select>
+                <button id="btn-add-list">Adicionar Lista</button>
+            </div>
+            
+            <div id="list-container"></div>
+        </div>
+
+        <div class="reset-section">
+            <button id="btn-reset">Resetar Tudo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
